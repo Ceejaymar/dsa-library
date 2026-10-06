@@ -1,0 +1,8 @@
+{
+  "name": "dsa-library",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch",
+    "test": "bun test"
+  }
+}
