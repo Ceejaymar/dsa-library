@@ -3,6 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "bun --watch",
-    "test": "bun test"
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage"
   }
 }
